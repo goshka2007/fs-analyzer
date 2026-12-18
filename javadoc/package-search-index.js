@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"l":"ru.spbgut.fsanalyzer"},{"l":"ru.spbgut.fsanalyzer.model"},{"l":"ru.spbgut.fsanalyzer.service"},{"l":"ru.spbgut.fsanalyzer.task"},{"l":"ru.spbgut.fsanalyzer.ui"},{"l":"ru.spbgut.fsanalyzer.util"}];updateSearchResults();
